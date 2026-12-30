@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+weights/
+*.pth
+imagenette2-160/
+.DS_Store
