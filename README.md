@@ -4,7 +4,17 @@ Yaw Osei Adjei and Benjamin Tei Partey
 
 A model update can reverse an attribution without changing its size. This audit asks whether a comparison with continued training still holds for every allowed choice of which feature groups retain their signs. The same choice must apply across runs.
 
-## Check the headline results
+## Check the published data
+
+Download [Attribution_Audit_Data.zip](https://zenodo.org/records/25775804/files/Attribution_Audit_Data.zip?download=1) without unpacking it. With Python 3.12, NumPy and pandas installed, run
+
+```sh
+python verify_archive.py Attribution_Audit_Data.zip
+```
+
+This checks the archive digest and recalculates all 336 bounds from the stored fit arrays and prediction transitions from the seven pairs of logits. It does not import the solver. The last two cutoffs are exploratory sensitivity checks. Seed indices 0 and 1 correspond to series 1 and 2 in the article.
+
+## Check the repository tables
 
 Use Python 3.12 in a clean environment. From the repository root run
 
